@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Bot Panel</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WhatsApp Bot Control Panel</h1>
+
+        <div id="status-container">
+            <h2>Status</h2>
+            <p id="status">Connecting to server...</p>
+        </div>
+
+        <div id="qr-container">
+            <h2>Scan QR Code</h2>
+            <p>Scan this QR code with your WhatsApp app to connect.</p>
+            <img id="qr-image" src="" alt="QR Code">
+        </div>
+
+        <div id="control-panel">
+            <h2>Send Message</h2>
+            <form id="send-form">
+                <input type="text" id="number" placeholder="Enter phone number (e.g., 628123...)" required>
+                <textarea id="message" placeholder="Type your message here..." required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <div id="logs-container">
+            <h2>Logs</h2>
+            <pre id="logs"></pre>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+</body>
+</html>
